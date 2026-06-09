@@ -9,10 +9,7 @@ body {
   overflow-x: hidden;
 }
 
-.container {
-  width: 95%;
-  margin: auto;
-}
+
 
 .flex {
   display: flex;
